@@ -4,6 +4,7 @@
     "frontend"
   ],
   "name": "razorpay",
+  "license": "MIT",
   "scripts": {},
   "version": "1.0.0",
   "dependencies": {

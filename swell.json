@@ -1,5 +1,6 @@
 {
   "description": "Razorpay payment gateway",
+  "repository_url": "https://github.com/swellstores/payment-example-app",
   "id": "razorpay",
   "name": "Razorpay",
   "type": "integration",
